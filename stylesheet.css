@@ -1,0 +1,25 @@
+.headnote-label {
+    padding: 0 8px;
+}
+
+.headnote-placeholder {
+    color: rgba(255, 255, 255, 0.5);
+    font-style: italic;
+}
+
+.headnote-dialog-content {
+    spacing: 12px;
+    padding: 16px 20px;
+    min-width: 420px;
+}
+
+.headnote-dialog-title {
+    font-weight: bold;
+    font-size: 1.1em;
+    padding-bottom: 4px;
+}
+
+.headnote-dialog-entry {
+    min-width: 380px;
+    padding: 6px 8px;
+}

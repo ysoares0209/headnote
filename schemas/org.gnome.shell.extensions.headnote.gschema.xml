@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.headnote" path="/org/gnome/shell/extensions/headnote/">
+    <key name="edit-intent-shortcut" type="as">
+      <default><![CDATA[['<Super>i']]]></default>
+      <summary>Edit the intent for the current workspace</summary>
+      <description>Global shortcut that opens the intent editor modal for whatever workspace is currently active.</description>
+    </key>
+  </schema>
+</schemalist>

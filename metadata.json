@@ -1,0 +1,8 @@
+{
+  "uuid": "headnote@yan.westpoint.io",
+  "name": "Headnote",
+  "description": "Attach a short intent sentence to each workspace and surface it in the panel.",
+  "shell-version": ["42"],
+  "settings-schema": "org.gnome.shell.extensions.headnote",
+  "url": ""
+}
